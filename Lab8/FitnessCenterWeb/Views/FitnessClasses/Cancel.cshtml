@@ -1,0 +1,72 @@
+﻿@model FitnessClass
+
+@{
+    ViewData["Title"] = "Cancel Class";
+}
+
+<h2>Cancel Fitness Class</h2>
+
+<div class="alert alert-warning">
+    Are you sure you want to cancel this class?
+    All booked members will be notified.
+</div>
+
+<dl class="row">
+
+    <dt class="col-sm-3">Class Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Trainer</dt>
+    <dd class="col-sm-9">@Model.Trainer.Name</dd>
+
+    <dt class="col-sm-3">Start Time</dt>
+    <dd class="col-sm-9">
+        @Model.StartTime.ToString("dd/MM/yyyy HH:mm")
+    </dd>
+
+    <dt class="col-sm-3">Total Bookings</dt>
+    <dd class="col-sm-9">@Model.Bookings.Count</dd>
+
+</dl>
+
+<h5>Booked Members</h5>
+
+@if (Model.Bookings.Count == 0)
+{
+    <p>No members have booked this class.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Member Code</th>
+                <th>Member Name</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var booking in Model.Bookings)
+            {
+                <tr>
+                    <td>@booking.Member.Id</td>
+                    <td>@booking.Member.Name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<form asp-action="Cancel"
+      asp-route-id="@Model.Id"
+      method="post">
+
+    <button type="submit" class="btn btn-danger">
+        Confirm Cancellation
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Back
+    </a>
+
+</form>

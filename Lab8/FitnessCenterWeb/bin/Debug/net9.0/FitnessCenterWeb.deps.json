@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FitnessCenterWeb/1.0.0": {
+        "dependencies": {
+          "FitnessCenterLibrary": "1.0.0"
+        },
+        "runtime": {
+          "FitnessCenterWeb.dll": {}
+        }
+      },
+      "FitnessCenterLibrary/1.0.0": {
+        "runtime": {
+          "FitnessCenterLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FitnessCenterWeb/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FitnessCenterLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

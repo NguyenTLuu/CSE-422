@@ -1,0 +1,551 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\cancel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\cancel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\_classform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\_classform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\fitnessclasses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\fitnessclasses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\controllers\\fitnessclassescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\controllers\\fitnessclassescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\fitnesscenterweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\fitnesscenterweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\members\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\members\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\members\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\members\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\members\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\members\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\viewmodels\\fitnessclassformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\viewmodels\\fitnessclassformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\viewmodels\\memberformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\viewmodels\\memberformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45B4483-4C71-4975-AF20-0FB7D02D8E1A}|FitnessCenterWeb\\FitnessCenterWeb.csproj|solutionrelative:fitnesscenterweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\services\\cachedfitnessclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\services\\cachedfitnessclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\services\\fitnessclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\services\\fitnessclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\services\\ifitnessclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\services\\ifitnessclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\services\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\services\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\fitnessclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\fitnessclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{292C86E7-1021-4051-AA76-9E22C188183D}|FitnessCenterConsole\\FitnessCenterConsole.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{292C86E7-1021-4051-AA76-9E22C188183D}|FitnessCenterConsole\\FitnessCenterConsole.csproj|solutionrelative:fitnesscenterconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|d:\\study\\cse 422\\cse 422\\lab8\\fitnesscenterlibrary\\repositories\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6F391C-7D30-44F1-A969-275570D66E51}|FitnessCenterLibrary\\FitnessCenterLibrary.csproj|solutionrelative:fitnesscenterlibrary\\repositories\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 2433,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FitnessClassesController.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Controllers\\FitnessClassesController.cs",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Controllers\\FitnessClassesController.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Controllers\\FitnessClassesController.cs",
+              "RelativeToolTip": "FitnessCenterWeb\\Controllers\\FitnessClassesController.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAAqwDoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:12:17.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ClassForm.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\_ClassForm.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\_ClassForm.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\_ClassForm.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\_ClassForm.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwC0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:12:00.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cancel.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Cancel.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\Cancel.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Cancel.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\Cancel.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwC8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:11:52.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Book.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\Book.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Book.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\Book.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwEAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:11:44.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\Delete.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Delete.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\Delete.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:11:38.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\Edit.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Edit.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:11:30.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Create.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\Create.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Create.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:11:24.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Index.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\FitnessClasses\\Index.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\FitnessClasses\\Index.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\FitnessClasses\\Index.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAcwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:11:16.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:08:46.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:08:02.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\Members\\Delete.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Delete.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\Members\\Delete.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwB8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:07:00.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\Members\\Edit.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Edit.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\Members\\Edit.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwCcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:06:51.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Create.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\Members\\Create.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Create.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\Members\\Create.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:06:39.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Index.cshtml",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Views\\Members\\Index.cshtml",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Views\\Members\\Index.cshtml",
+              "RelativeToolTip": "FitnessCenterWeb\\Views\\Members\\Index.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwFYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T16:06:27.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookingViewModel.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\ViewModels\\BookingViewModel.cs",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\ViewModels\\BookingViewModel.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\ViewModels\\BookingViewModel.cs",
+              "RelativeToolTip": "FitnessCenterWeb\\ViewModels\\BookingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:06:04.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FitnessClassFormViewModel.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\ViewModels\\FitnessClassFormViewModel.cs",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\ViewModels\\FitnessClassFormViewModel.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\ViewModels\\FitnessClassFormViewModel.cs",
+              "RelativeToolTip": "FitnessCenterWeb\\ViewModels\\FitnessClassFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:05:57.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FitnessCenterWeb",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\FitnessCenterWeb.csproj",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\FitnessCenterWeb.csproj",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\FitnessCenterWeb.csproj*",
+              "RelativeToolTip": "FitnessCenterWeb\\FitnessCenterWeb.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T15:53:11.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MemberFormViewModel.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\ViewModels\\MemberFormViewModel.cs",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\ViewModels\\MemberFormViewModel.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\ViewModels\\MemberFormViewModel.cs",
+              "RelativeToolTip": "FitnessCenterWeb\\ViewModels\\MemberFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:05:48.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Controllers\\MembersController.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "FitnessCenterWeb\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAiwIUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:04:53.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Program.cs",
+              "RelativeDocumentMoniker": "FitnessCenterWeb\\Program.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterWeb\\Program.cs",
+              "RelativeToolTip": "FitnessCenterWeb\\Program.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAIwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:02:27.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\MemberService.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Services\\MemberService.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\MemberService.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Services\\MemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:55:49.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\IMemberService.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Services\\IMemberService.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\IMemberService.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Services\\IMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:55:40.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterConsole\\Program.cs",
+              "RelativeDocumentMoniker": "FitnessCenterConsole\\Program.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterConsole\\Program.cs",
+              "RelativeToolTip": "FitnessCenterConsole\\Program.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAuwLkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:34:23.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FitnessClass.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\FitnessClass.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\FitnessClass.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\FitnessClass.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\FitnessClass.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAAAMgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:31:56.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Person.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Person.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Person.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:19:16.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CachedFitnessClassService.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\CachedFitnessClassService.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Services\\CachedFitnessClassService.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\CachedFitnessClassService.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Services\\CachedFitnessClassService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAswFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:30:14.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FitnessClassService.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\FitnessClassService.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Services\\FitnessClassService.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\FitnessClassService.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Services\\FitnessClassService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:30:08.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IFitnessClassService.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\IFitnessClassService.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Services\\IFitnessClassService.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Services\\IFitnessClassService.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Services\\IFitnessClassService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:30:01.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:29:51.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:29:44.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IEntity.cs",
+              "DocumentMoniker": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Repositories\\IEntity.cs",
+              "RelativeDocumentMoniker": "FitnessCenterLibrary\\Repositories\\IEntity.cs",
+              "ToolTip": "D:\\Study\\CSE 422\\CSE 422\\Lab8\\FitnessCenterLibrary\\Repositories\\IEntity.cs",
+              "RelativeToolTip": "FitnessCenterLibrary\\Repositories\\IEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:29:36.708Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

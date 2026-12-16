@@ -1,0 +1,170 @@
+﻿@model IReadOnlyList<FitnessClass>
+
+@{
+    ViewData["Title"] = "Fitness Classes";
+}
+
+<h2>Fitness Classes</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"]
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"]
+    </div>
+}
+
+<div class="mb-3">
+    <a asp-action="Create" class="btn btn-primary">
+        Add Class
+    </a>
+</div>
+
+<form asp-action="Index" method="get" class="mb-3">
+    <div class="row">
+
+        <div class="col-md-4">
+            <label class="form-label">Trainer</label>
+
+            <select name="trainerId"
+                    asp-items="ViewBag.Trainers"
+                    class="form-select">
+
+                <option value="">All Trainers</option>
+
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Date</label>
+
+            <input type="date"
+                   name="date"
+                   value="@ViewBag.SelectedDate"
+                   class="form-control" />
+        </div>
+
+        <div class="col-md-4 d-flex align-items-end gap-2">
+            <button type="submit" class="btn btn-primary">
+                Filter
+            </button>
+
+            <a asp-action="Index" class="btn btn-secondary">
+                Reset
+            </a>
+        </div>
+
+    </div>
+</form>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-striped">
+
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Class Name</th>
+                <th>Trainer</th>
+                <th>Start Time</th>
+                <th>End Time</th>
+                <th>Bookings</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var fitnessClass in Model)
+            {
+                <tr>
+                    <td>@fitnessClass.Id</td>
+                    <td>@fitnessClass.Name</td>
+                    <td>@fitnessClass.Trainer.Name</td>
+
+                    <td>
+                        @fitnessClass.StartTime.ToString("dd/MM/yyyy HH:mm")
+                    </td>
+
+                    <td>
+                        @fitnessClass.EndTime.ToString("dd/MM/yyyy HH:mm")
+                    </td>
+
+                    <td>
+                        @fitnessClass.Bookings.Count / @fitnessClass.Capacity
+                    </td>
+
+                    <td>
+                        @if (fitnessClass.IsCancelled)
+                        {
+                            <span class="badge bg-danger">
+                                Cancelled
+                            </span>
+                        }
+                        else if (fitnessClass.StartTime <= DateTime.Now)
+                        {
+                            <span class="badge bg-secondary">
+                                Started
+                            </span>
+                        }
+                        else if (fitnessClass.Bookings.Count >= fitnessClass.Capacity)
+                        {
+                            <span class="badge bg-warning text-dark">
+                                Full
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-success">
+                                Available
+                            </span>
+                        }
+                    </td>
+
+                    <td>
+                        @if (!fitnessClass.IsCancelled)
+                        {
+                            <a asp-action="Book"
+                               asp-route-id="@fitnessClass.Id"
+                               class="btn btn-success btn-sm">
+                                Book
+                            </a>
+
+                            <a asp-action="Edit"
+                               asp-route-id="@fitnessClass.Id"
+                               class="btn btn-warning btn-sm">
+                                Edit
+                            </a>
+
+                            <a asp-action="Cancel"
+                               asp-route-id="@fitnessClass.Id"
+                               class="btn btn-secondary btn-sm">
+                                Cancel
+                            </a>
+                        }
+
+                        <a asp-action="Delete"
+                           asp-route-id="@fitnessClass.Id"
+                           class="btn btn-danger btn-sm">
+                            Delete
+                        </a>
+                    </td>
+                </tr>
+            }
+
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="8" class="text-center">
+                        No classes found.
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
